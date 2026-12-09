@@ -1,0 +1,14 @@
+# Blueprint Render untuk DEMO publik (data direset saat restart/deploy karena tanpa disk persisten).
+# Untuk toko sungguhan: tambah disk di /data, hapus DEMO_MODE dan SEED_DEMO, isi ADMIN_EMAIL/ADMIN_PASSWORD
+# dan kunci Midtrans/Biteship/Twilio (lihat DEPLOY.md).
+services:
+  - type: web
+    name: pasarku-demo
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: DEMO_MODE
+        value: "1"
+      - key: SEED_DEMO
+        value: "1"

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f766e">
+<title>Pasarku</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a href="#/" class="logo"><img src="logo.svg" alt="" width="28" height="28">Pasarku</a>
+  <form id="searchForm" class="search" role="search">
+    <input id="q" type="search" aria-label="Cari produk" placeholder="Cari produk atau toko">
+  </form>
+  <nav class="icons" aria-label="Pintasan">
+    <a href="#/chat" class="iconbtn" aria-label="Chat">Chat<span id="chatCount" class="badge" hidden></span></a>
+    <a href="#/cart" class="iconbtn" aria-label="Keranjang">Keranjang<span id="cartCount" class="badge" hidden></span></a>
+  </nav>
+</header>
+<main id="view"></main>
+<nav class="bottom" aria-label="Menu utama">
+  <a href="#/" data-nav="">Beranda</a>
+  <a href="#/cart" data-nav="cart">Keranjang</a>
+  <a href="#/orders" data-nav="orders">Pesanan</a>
+  <a href="#/notifications" data-nav="notifications">Notifikasi<span id="notifCount" class="badge" hidden></span></a>
+  <a href="#/account" data-nav="account">Akun</a>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

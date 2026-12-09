@@ -1,0 +1,8 @@
+{
+  "name": "pasarku",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Prototipe marketplace (pembeli, penjual, admin) dengan SQLite bawaan Node dan Midtrans Snap, tanpa dependensi.",
+  "scripts": { "start": "node server.js", "test": "node test.js && node test-gateway.js && node test-shipping.js && node test-otp.js" },
+  "engines": { "node": ">=22.13" }
+}
